@@ -1,6 +1,6 @@
 # PMOD-series-resistor-board
 
-My [Kicad library](https://github.com/atoomnetmarc/ATOOMNETKICAD) is used in this project.
+This project uses my [KiCad library](https://github.com/atoomnetmarc/ATOOMNETKICAD).
 
 ![](Kicad/PMOD%20series%20resistor%20board.jpg)
 
@@ -8,7 +8,7 @@ My [Kicad library](https://github.com/atoomnetmarc/ATOOMNETKICAD) is used in thi
 
 Solder RN1, RN2, RN3 and RN4.
 
-Measure with ohmmeter between J1+J2 and J3+4 for solder bridges and correct if needed.
+Measure with an ohmmeter between J1+J2 and J3+J4 for solder bridges. Correct them if needed.
 
 Solder the rest of the headers.
 
